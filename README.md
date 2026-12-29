@@ -48,7 +48,7 @@ Bitcoin OTC is a user trust and reputation network associated with Bitcoin tradi
 
 Original dataset: [SNAP — Bitcoin OTC](https://snap.stanford.edu/data/soc-sign-bitcoin-otc.html).
 
-The raw dataset is not required to inspect the committed result tables. To rerun analyses that read the raw data, download the dataset from SNAP and place `soc-sign-bitcoinotc.csv.gz` in the repository root.
+The raw dataset is not required to inspect the committed result tables. To rerun analyses that read the raw data, download the dataset from SNAP and place `soc-sign-bitcoinotc.csv.gz` in the `data/` directory.
 
 ## Methods
 
@@ -97,6 +97,8 @@ temporal-network-ranking-stability/
 ├── methodology.md
 ├── requirements.txt
 ├── .gitignore
+├── data/
+│   └── soc-sign-bitcoinotc.csv.gz
 ├── scripts/
 │   ├── 05_matched_node_robustness.py
 │   ├── 06_statistical_controls.py
@@ -155,7 +157,7 @@ python experiment.py
 Matched-node robustness experiment:
 
 ```bash
-python scripts/05_matched_node_experiments.py
+python scripts/05_matched_node_robustness.py
 ```
 
 Statistical controls:
@@ -170,7 +172,7 @@ Spectral mechanism diagnostics:
 python scripts/07_spectral_mechanism_analysis.py
 ```
 
-The supplementary scripts read the Bitcoin OTC dataset from the repository root and write their generated result tables to `results/`. Existing CSV files in `results/` are the saved experimental outputs; running the scripts again may regenerate or overwrite corresponding files.
+The supplementary scripts read the Bitcoin OTC dataset from the `data/` directory and write their generated result tables to `results/`. Existing CSV files in `results/` are the saved experimental outputs; running the scripts again may regenerate or overwrite corresponding files.
 
 ## Methodology
 
