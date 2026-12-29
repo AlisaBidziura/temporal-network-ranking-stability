@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Raw datasets
+data/raw/*
+!data/raw/.gitkeep
+data/soc-sign-bitcoinotc.csv
+data/soc-sign-bitcoinotc.csv.gz
+
+# Temporary files
+*.log
+*.tmp
+
+# Large intermediate experiment outputs
+results/intermediate/
